@@ -1,6 +1,8 @@
 Hello!! KubeJS Compat!!!
 
-`ServerEvents.recipes(event => {
+
+```javascript
+ServerEvents.recipes(event => {
   event.recipes.malum.spirit_infusion(
     "2x salmon", //Input
     "4x cod", //Result
@@ -56,4 +58,4 @@ Hello!! KubeJS Compat!!!
     //  "tagRegex": ""
     //}
   )
-})`
+})```
